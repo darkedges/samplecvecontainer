@@ -1,0 +1,9 @@
+services:
+  samplecve:
+    image: darkedges/samplecve:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: samplecve
+    ports:
+      - "8081:8080"
